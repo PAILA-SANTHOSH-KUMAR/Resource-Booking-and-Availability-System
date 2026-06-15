@@ -1,0 +1,17 @@
+# Java / Spring Boot
+target/
+*.class
+
+# Maven/Gradle
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
